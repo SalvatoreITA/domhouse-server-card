@@ -1,0 +1,6 @@
+{
+  "name": "DomHouse Server Card",
+  "filename": "domhouse-server-card.js",
+  "render_readme": true,
+  "homeassistant": "2024.12.0"
+}
